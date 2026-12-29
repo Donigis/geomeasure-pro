@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-ssr
+saida
+*.local
+.env
+.claude
+.DS_Store

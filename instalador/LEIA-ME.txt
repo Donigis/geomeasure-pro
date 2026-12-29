@@ -1,0 +1,10 @@
+﻿GEOMEASURE PRO
+
+A pasta "app" contém o programa em arquivos soltos. Mudou um arquivo ali,
+a mudança aparece ao reabrir o programa. Não é preciso instalar de novo.
+
+Atualização: ao abrir, o programa procura versão nova no endereço que está
+em configuracao.ini. Se você alterar a pasta "app" à mão, ele respeita a sua
+versão e para de trocá-la. Para voltar a receber atualizações, instale de novo.
+
+Se algo der errado, veja o arquivo registro.txt.
